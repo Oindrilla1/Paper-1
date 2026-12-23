@@ -57,7 +57,12 @@ deterinv=det(sigmainv)
 deterinv
 product=deter*deterinv
 product
-cldata=c(2.71,14.10,3.00,-0.31,14.10,97.42,6.59,256.40,422.54,8.04,2.02,0.23)
-cl=matrix(cldata,nrow=4,ncol=3,byrow=TRUE)
-cl
-Cov(1,)
+nof=c(1.46,2.09,4.57,6.07,18.98,25.46,0.06,2.04,3.93,0.62,0.10,0.11)
+nofmatrix=matrix(nof,ncol=3,nrow=4,byrow=TRUE)
+Vcovnof1=c(2.703233,14.08443,2.99505,-0.3148167,14.08443,97.43843,18.80805,-2.756217,2.99505,18.80805,3.7449,-0.4974,-0.3148167,-2.756217,-0.4974,0.08843333)
+sigmanof1=matrix(Vcovnof1,ncol=4,nrow=4,byrow=TRUE)
+sigmanof1
+deternof1=det(sigmanof1)
+deternof1
+var(nofmatrix[1,])
+cov(nofmatrix[1,],nofmatrix[2,])
