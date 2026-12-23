@@ -46,8 +46,18 @@ print(bpmustardcl_info$stats)
 boxplot(nbenmustard~Zone,main="Number of beneficiaries in Lakh of Mustard crop over the period 2020 to 2023",ylim=c(0,3),col=c("seagreen","purple","pink"),horizontal = TRUE)
 bpmustardben_info=boxplot(nbenmustard~Zone,main="Number of beneficiaries in Lakh of Mustard crop over the period 2020 to 2023",ylim=c(0,3),col=c("seagreen","purple","pink"),horizontal = TRUE)
 print(bpmustardben_info$stats)
-Varcov=c(714.35,2904.46,5169.59,-91.47,2904.46,116266.56,46928.47,-1096.09,5169.59,46928.47,43837.76,-841.56,-91.47,-1096.09,-841.56,16.73)
+Varcov=c(714.2989,2903.847,5169.244,-91.44215,2903.847,116266.1,46927.75,-1096.899,5169.244,46927.75,43836.99,-841.636,-91.44215,-1096.899,-841.636,16.7401)
 sigma=matrix(Varcov,ncol=4,nrow=4,byrow=TRUE)
 sigma
-det=determinant(sigma)
-det
+deter=det(sigma)
+deter
+sigmainv=solve(sigma)
+sigmainv
+deterinv=det(sigmainv)
+deterinv
+product=deter*deterinv
+product
+cldata=c(2.71,14.10,3.00,-0.31,14.10,97.42,6.59,256.40,422.54,8.04,2.02,0.23)
+cl=matrix(cldata,nrow=4,ncol=3,byrow=TRUE)
+cl
+Cov(1,)
